@@ -2,6 +2,14 @@
 
 Website pembelajaran statis untuk membantu mahasiswa dan dosen mengakses ringkasan materi mata kuliah Ilmu Sosial dan Budaya Dasar (ISBD). Materi disusun per pertemuan, dilengkapi pencarian, estimasi waktu baca, daftar isi bab, poin penting, referensi, dan fitur cetak atau simpan sebagai PDF.
 
+## Tim pengembang
+
+| Nama | Peran | Tanggung jawab |
+| --- | --- | --- |
+| Muhammad Rifqi Jastiartha (2409116117) | Web Developer | Pengembangan UI dan penyusunan konteks website. |
+| Muhammad Romadhoni Alfatih (2409116104) | Developer | Formatting dan layouting halaman website. |
+| Dafa Firdaus (2409116093) | Project Manager | Pengelolaan proyek melalui GitHub dan dokumentasi. |
+
 ## Isi proyek
 
 ```text
