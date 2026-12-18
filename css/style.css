@@ -47,6 +47,12 @@ a{color:inherit}.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
 .article h2{font-size:1.5rem;margin:44px 0 12px}.article p{margin-bottom:14px}
 .article ul{padding-left:22px;margin-bottom:14px}.article li{margin-bottom:6px}
 .notice{background:#f3e9e3;border-left:3px solid var(--terra);padding:14px 18px;border-radius:var(--r);margin:20px 0;font-size:.93rem}
+.table-wrap{width:100%;overflow-x:auto;margin:18px 0 32px}
+.role-table{width:100%;border-collapse:collapse;font-size:.9rem;line-height:1.55}
+.role-table th,.role-table td{border:1px solid var(--line);padding:11px 12px;text-align:left;vertical-align:top}
+.role-table th{background:var(--navy);color:var(--white);font-size:.85rem}
+.role-table tbody tr:nth-child(even){background:var(--white)}
+.developer-id{color:var(--muted);font-size:.82rem}
 .article-actions{padding-top:22px}.article-actions .btn{display:inline-flex;align-items:center;gap:8px}
 .toc{background:var(--white);border:1px solid var(--line);border-radius:var(--r);padding:18px 22px;margin:22px 0 30px}
 .toc ol{padding-left:22px;margin-top:8px}.toc li{margin:3px 0}.toc a{color:var(--navy);text-decoration:none}.toc a:hover{color:var(--terra);text-decoration:underline}
