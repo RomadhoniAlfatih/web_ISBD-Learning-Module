@@ -1,0 +1,13 @@
+# Konfigurasi editor lokal, termasuk path peluncuran khusus mesin
+.vscode/
+
+# File sistem operasi dan editor
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# Konfigurasi lokal atau rahasia
+.env
+.env.*
+!.env.example
