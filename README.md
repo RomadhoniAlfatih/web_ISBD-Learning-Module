@@ -6,9 +6,9 @@ Website pembelajaran statis untuk membantu mahasiswa dan dosen mengakses ringkas
 
 | Nama | Peran | Tanggung jawab |
 | --- | --- | --- |
-| Muhammad Rifqi Jastiartha (2409116117) | Web Developer | Pengembangan UI dan penyusunan konteks website. |
-| Muhammad Romadhoni Alfatih (2409116104) | Developer | Formatting dan layouting halaman website. |
-| Dafa Firdaus (2409116093) | Project Manager | Pengelolaan proyek melalui GitHub dan dokumentasi. |
+| Muhammad Rifqi Jastiartha (2409116117) | Full Stack Developer | Pengembangan UI dan penyusunan rangkaian & konteks website. |
+| Muhammad Romadhoni Alfatih (2409116104) | Web Developer & Doccumentation | Formatting dan layouting halaman website, GitHub. |
+| Dafa Firdaus (2409116093) | Project Manager | Koordinator Project & Pengelolaan proyek melalui GitHub dan dokumentasi. |
 
 ## Isi proyek
 
