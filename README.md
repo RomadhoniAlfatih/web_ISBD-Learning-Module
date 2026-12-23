@@ -19,6 +19,7 @@ ISBD-Learning/
 ├── detail-materi.html        # Kerangka halaman detail materi
 ├── tentang-isbd.html         # Pengenalan mata kuliah ISBD
 ├── tentang-website.html      # Informasi website, pengembang, dan mata kuliah
+├── kredit-foto.html          # Kredit dan lisensi foto lokal
 ├── css/
 │   └── style.css             # Gaya, tata letak responsif, dan gaya cetak
 ├── js/
@@ -31,7 +32,7 @@ ISBD-Learning/
 └── README.md                 # Dokumentasi utama
 ```
 
-Folder `assets/images/` dan `assets/icons/` menyediakan tempat untuk aset yang ditambahkan kemudian. File `.gitkeep` menjaga folder kosong tetap tercatat di Git.
+Folder `assets/images/` berisi foto lokal Kalimantan Timur dan motif dekoratif yang digunakan website. Atribusi, sumber, serta lisensi foto tercantum di halaman `kredit-foto.html`.
 
 ## Menjalankan website
 
@@ -92,4 +93,4 @@ Proyek ini dapat dihosting sebagai situs statis, misalnya melalui GitHub Pages. 
 
 ## Sumber dan atribusi
 
-Ringkasan materi disusun dari slide perkuliahan ISBD yang dicantumkan pada setiap materi. Website ini merupakan media belajar pendamping dan bukan pengganti slide atau materi resmi dosen.
+Ringkasan materi disusun dari slide perkuliahan ISBD yang dicantumkan pada setiap materi. Foto lokal dipilih untuk menghubungkan bahasan ISBD dengan kehidupan budaya, masyarakat, dan lingkungan Kalimantan Timur; sumber dan ketentuan lisensinya dicantumkan di halaman [Kredit Foto](kredit-foto.html). Website ini merupakan media belajar pendamping dan bukan pengganti slide atau materi resmi dosen.
